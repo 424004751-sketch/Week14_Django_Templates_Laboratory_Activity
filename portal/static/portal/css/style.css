@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #20364b;
+    background: #f3f6fa;
+}
+
+header {
+    background: #173c5a;
+    color: white;
+    padding: 18px 6%;
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+header img {
+    border-radius: 12px;
+}
+
+header h2 {
+    margin-right: auto;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+}
+
+nav a:hover {
+    background: #315d7c;
+}
+
+a:focus-visible {
+    outline: 3px solid #ffd66b;
+    outline-offset: 4px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.hero {
+    background: #e3edf6;
+    padding: 65px 35px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #356c92;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    color: #173c5a;
+    font-size: 42px;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 15px auto 28px;
+    font-size: 18px;
+}
+
+.primary-link {
+    display: inline-block;
+    background: #173c5a;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.primary-link:hover {
+    background: #285c7e;
+}
+
+.features {
+    margin-top: 50px;
+}
+
+.features h2,
+.content-card h2 {
+    color: #173c5a;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-card,
+.content-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(23, 60, 90, 0.07);
+}
+
+.feature-card h3 {
+    color: #285c7e;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.content-card {
+    max-width: 800px;
+    margin: auto;
+}
+
+footer {
+    background: #173c5a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 60px;
+}
+
+@media (max-width: 650px) {
+    .header-inner {
+        flex-direction: column;
+    }
+
+    header h2 {
+        margin: 0;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+}
